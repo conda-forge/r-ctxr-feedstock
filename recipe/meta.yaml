@@ -3,7 +3,7 @@
 
 package:
   name: r-ctxr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a564333c97261ffcf31baf8f343ddab00d729d6dc1ebce2321a46a7d338aea9a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
